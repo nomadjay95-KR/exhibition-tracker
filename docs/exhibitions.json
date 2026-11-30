@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-23T15:25:06+09:00",
-  "count": 162,
+  "generated_at": "2026-11-30T15:54:18+09:00",
+  "count": 154,
   "topics": [
     "리테일/유통",
     "식품/F&B",
@@ -659,16 +659,16 @@
       ]
     },
     {
-      "name": "<모집> 8월 시민 댄스 나이트",
+      "name": "LALARECIPE x MeME : Happiness Recipe for Every Skin",
       "start_date": "2026-08-01",
-      "end_date": "2026-08-28",
-      "venue": "DDP 어울림 광장",
-      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=764&boardno=16&act=view",
-      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20260730060021912.jpg",
+      "end_date": "2026-09-30",
+      "venue": "DDP 기타",
+      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=612&boardno=15&act=view",
+      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20260826093327591.jpg",
       "source": "DDP",
       "relevant": true,
       "topics": [
-        "디자인/문화/예술"
+        "패션/뷰티"
       ]
     },
     {
@@ -789,19 +789,6 @@
       "relevant": true,
       "topics": [
         "디자인/문화/예술"
-      ]
-    },
-    {
-      "name": "DDP 루프탑투어 2026",
-      "start_date": "2026-09-04",
-      "end_date": "2026-11-29",
-      "venue": "DDP 기타",
-      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=14&boardno=145&act=view",
-      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20260814044615622.jpg",
-      "source": "DDP",
-      "relevant": false,
-      "topics": [
-        "기타"
       ]
     },
     {
@@ -1149,6 +1136,19 @@
       ]
     },
     {
+      "name": "[DDP 협력전시] 2026 VIDAK 한글, 새로운 100년 국제포스터전",
+      "start_date": "2026-10-31",
+      "end_date": "2026-11-06",
+      "venue": "DDP 기타",
+      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=618&boardno=15&act=view",
+      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20261027101834905.jpg",
+      "source": "DDP",
+      "relevant": true,
+      "topics": [
+        "디자인/문화/예술"
+      ]
+    },
+    {
       "name": "[모집] DDP 버스킹 11월 아티스트 모집",
       "start_date": "2026-11-01",
       "end_date": "2026-11-30",
@@ -1198,19 +1198,6 @@
       "relevant": false,
       "topics": [
         "기타"
-      ]
-    },
-    {
-      "name": "[모집] 11월 시민 댄스 나이트",
-      "start_date": "2026-11-02",
-      "end_date": "2026-11-27",
-      "venue": "DDP 어울림 광장",
-      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=797&boardno=16&act=view",
-      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20261102024232606.jpg",
-      "source": "DDP",
-      "relevant": true,
-      "topics": [
-        "디자인/문화/예술"
       ]
     },
     {
@@ -1267,6 +1254,19 @@
       ]
     },
     {
+      "name": "1159X FUTURE BEAUTY LAB : 미래의 뷰티를 경험하다",
+      "start_date": "2026-11-16",
+      "end_date": "2026-12-20",
+      "venue": "DDP 기타",
+      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=626&boardno=15&act=view",
+      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20261125121708050.jpg",
+      "source": "DDP",
+      "relevant": true,
+      "topics": [
+        "패션/뷰티"
+      ]
+    },
+    {
       "name": "스타 버스킹 나이트 왕중왕전",
       "start_date": "2026-11-18",
       "end_date": "2026-11-18",
@@ -1320,282 +1320,6 @@
       ]
     },
     {
-      "name": "서울시 미용예술경연대회",
-      "start_date": "2026-11-23",
-      "end_date": "2026-11-23",
-      "venue": "제3전시실",
-      "url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2315",
-      "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3728",
-      "source": "SETEC",
-      "relevant": true,
-      "topics": [
-        "패션/뷰티",
-        "디자인/문화/예술"
-      ]
-    },
-    {
-      "name": "2026 대한민국 정부혁신박람회",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-27",
-      "venue": "전시홀 1",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26060815",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469403&fileseq=1",
-      "source": "KINTEX",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "2026 스마트건설·안전·AI 엑스포",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-27",
-      "venue": "전시홀 3, 전시홀 4",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26071604",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469394&fileseq=1",
-      "source": "KINTEX",
-      "relevant": true,
-      "topics": [
-        "리빙/건축/인테리어",
-        "AI/IT/로보틱스"
-      ]
-    },
-    {
-      "name": "2026 블록체인 진흥주간",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-26",
-      "venue": "컨퍼런스룸E",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%eb%b8%94%eb%a1%9d%ec%b2%b4%ec%9d%b8-%ec%a7%84%ed%9d%a5%ec%a3%bc%ea%b0%84/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/홍보배너_1x1.jpg",
-      "source": "COEX",
-      "relevant": true,
-      "topics": [
-        "AI/IT/로보틱스"
-      ]
-    },
-    {
-      "name": "소싱인마켓",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-27",
-      "venue": "Hall C",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%86%8c%ec%8b%b1%ec%9d%b8%eb%a7%88%ec%bc%93/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/sourcing_visitor.jpg",
-      "source": "COEX",
-      "relevant": true,
-      "topics": [
-        "리테일/유통"
-      ]
-    },
-    {
-      "name": "디자인코리아 2026",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-29",
-      "venue": "Hall B",
-      "url": "https://www.coex.co.kr/exhibitions/%eb%94%94%ec%9e%90%ec%9d%b8%ec%bd%94%eb%a6%ac%ec%95%84-2026/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/디자인코리아-키비주얼-포스터-정사각형.png",
-      "source": "COEX",
-      "relevant": true,
-      "topics": [
-        "디자인/문화/예술"
-      ]
-    },
-    {
-      "name": "도쿄 기프트쇼 인 서울 2026",
-      "start_date": "2026-11-25",
-      "end_date": "2026-11-26",
-      "venue": "The Platz",
-      "url": "https://www.coex.co.kr/exhibitions/%eb%8f%84%ec%bf%84-%ea%b8%b0%ed%94%84%ed%8a%b8%ec%87%bc-%ec%9d%b8-%ec%84%9c%ec%9a%b8-2026/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/엠블럼_서울기프트쇼.jpg",
-      "source": "COEX",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "고양 가구엑스포 & 홈앤리빙 더아트페스타",
-      "start_date": "2026-11-26",
-      "end_date": "2026-11-29",
-      "venue": "전시홀 9",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26080707",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469412&fileseq=1",
-      "source": "KINTEX",
-      "relevant": true,
-      "topics": [
-        "리빙/건축/인테리어",
-        "디자인/문화/예술"
-      ]
-    },
-    {
-      "name": "제55회 맘앤베이비엑스포",
-      "start_date": "2026-11-26",
-      "end_date": "2026-11-29",
-      "venue": "전시홀 10",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26091701",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469353&fileseq=2",
-      "source": "KINTEX",
-      "relevant": true,
-      "topics": [
-        "키즈/베이비/교육"
-      ]
-    },
-    {
-      "name": "제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스",
-      "start_date": "2026-11-26",
-      "end_date": "2026-11-29",
-      "venue": "전시홀 5A, 전시홀 5B",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26090101",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469385&fileseq=4",
-      "source": "KINTEX",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "2026 서울디자인페스티벌",
-      "start_date": "2026-11-26",
-      "end_date": "2026-11-29",
-      "venue": "Hall A",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%eb%94%94%ec%9e%90%ec%9d%b8%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/02/sdf-로고-2-garam-yun.jpg",
-      "source": "COEX",
-      "relevant": true,
-      "topics": [
-        "디자인/문화/예술"
-      ]
-    },
-    {
-      "name": "2027 대한민국 재테크박람회",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-28",
-      "venue": "제1전시실, 제2전시실",
-      "url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2256",
-      "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3623",
-      "source": "SETEC",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "2026 국제아웃도어캠핑&레포츠페스티벌 더 파이널 시즌 PART 2",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "venue": "전시홀 7, 전시홀 8A",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26043007",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469177&fileseq=3",
-      "source": "KINTEX",
-      "relevant": true,
-      "topics": [
-        "라이프스타일/레저"
-      ]
-    },
-    {
-      "name": "제8회 대한민국 사회연대경제박람회 및 국제컨퍼런스",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "venue": "전시홀 5A, 전시홀 5B",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26090101",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469385&fileseq=8",
-      "source": "KINTEX",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "코리아 라면페스타",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "venue": "전시홀 8B",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26110408",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469420&fileseq=1",
-      "source": "KINTEX",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "2026 우리쌀 우리술 K-라이스 페스타",
-      "start_date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "venue": "전시홀 2",
-      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26070806",
-      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469428&fileseq=2",
-      "source": "KINTEX",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "38회 플래툰 컨벤션",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "venue": "제3전시실",
-      "url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2305",
-      "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3742",
-      "source": "SETEC",
-      "relevant": false,
-      "topics": [
-        "기타"
-      ]
-    },
-    {
-      "name": "제46회 iBN 호주유학 박람회",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "venue": "컨퍼런스룸(남) 3F",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c46%ed%9a%8c-ibn-%ed%98%b8%ec%a3%bc%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/10/대표이미지.png",
-      "source": "COEX",
-      "relevant": true,
-      "topics": [
-        "키즈/베이비/교육"
-      ]
-    },
-    {
-      "name": "제437회 웨덱스 웨딩박람회",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "venue": "코엑스 3층 317~318호",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c437%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-웨딩박람회_엠블럼_2.jpg",
-      "source": "COEX",
-      "relevant": true,
-      "topics": [
-        "라이프스타일/레저"
-      ]
-    },
-    {
-      "name": "솜프리마켓",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "venue": "제1전시실",
-      "url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2313",
-      "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3726",
-      "source": "SETEC",
-      "relevant": true,
-      "topics": [
-        "리테일/유통"
-      ]
-    },
-    {
-      "name": "스트릿 주짓수 챔피언쉽 서울 오픈",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "venue": "제2전시실",
-      "url": "https://www.setec.or.kr/front/schedule/view.do?sIdx=2312",
-      "image_url": "https://www.setec.or.kr/file/viewImg.do?fIdx=3725",
-      "source": "SETEC",
-      "relevant": true,
-      "topics": [
-        "라이프스타일/레저"
-      ]
-    },
-    {
       "name": "내일을 여는 디자인전: DDP NEXT DESIGN",
       "start_date": "2026-12-01",
       "end_date": "2026-12-05",
@@ -1622,11 +1346,24 @@
       ]
     },
     {
+      "name": "DDP 버스킹 12월 공연 일정 안내",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-31",
+      "venue": "DDP 어울림 광장",
+      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=40&boardno=147&act=view",
+      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20261123033707193.jpg",
+      "source": "DDP",
+      "relevant": true,
+      "topics": [
+        "디자인/문화/예술"
+      ]
+    },
+    {
       "name": "2026 서울국제발명전시회",
       "start_date": "2026-12-02",
       "end_date": "2026-12-05",
       "venue": "Hall C",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%ea%b5%ad%ec%a0%9c%eb%b0%9c%eb%aa%85%ec%a0%84%ec%8b%9c%ed%9a%8c/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%84%9c%ec%9a%b8%ea%b5%ad%ec%a0%9c%eb%b0%9c%eb%aa%85%ec%a0%84%ec%8b%9c%ed%9a%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
       "source": "COEX",
       "relevant": false,
@@ -1639,7 +1376,7 @@
       "start_date": "2026-12-02",
       "end_date": "2026-12-05",
       "venue": "Hall C",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad%eb%b0%9c%eb%aa%85%ed%8a%b9%ed%97%88%eb%8c%80%ec%a0%84/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad%eb%b0%9c%eb%aa%85%ed%8a%b9%ed%97%88%eb%8c%80%ec%a0%84/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
       "source": "COEX",
       "relevant": false,
@@ -1652,7 +1389,7 @@
       "start_date": "2026-12-02",
       "end_date": "2026-12-05",
       "venue": "Hall C",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%83%81%ed%91%9c%c2%b7%eb%94%94%ec%9e%90%ec%9d%b8%ea%b6%8c%e5%b1%95/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%83%81%ed%91%9c%c2%b7%eb%94%94%ec%9e%90%ec%9d%b8%ea%b6%8c%e5%b1%95/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2026-서울전-배너_국문-610x610-1.jpg",
       "source": "COEX",
       "relevant": true,
@@ -1665,7 +1402,7 @@
       "start_date": "2026-12-02",
       "end_date": "2026-12-06",
       "venue": "Hall B",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%9b%94%eb%93%9c-%ec%9b%b9%ed%88%b0-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/08/WEFE_키비주얼_1080x1080.png",
       "source": "COEX",
       "relevant": true,
@@ -1678,7 +1415,7 @@
       "start_date": "2026-12-02",
       "end_date": "2026-12-04",
       "venue": "Hall A",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=1&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c11%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%96%b4-%eb%8c%80%ec%a0%84-%ec%86%8c%ed%94%84%ed%8a%b8%ec%9b%a8%ec%9d%b4%eb%b8%8c-2026/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2025/03/소프트웨이브2026_26년도-코엑스웹배너_261119-2.png",
       "source": "COEX",
       "relevant": true,
@@ -1697,6 +1434,19 @@
       "relevant": true,
       "topics": [
         "디자인/문화/예술"
+      ]
+    },
+    {
+      "name": "2026 AI × 바이오 융합기술 파트너링데이",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "venue": "컨퍼런스룸(남) 3F",
+      "url": "https://www.coex.co.kr/exhibitions/2026-ai-x-%eb%b0%94%ec%9d%b4%ec%98%a4-%ec%9c%b5%ed%95%a9%ea%b8%b0%ec%88%a0-%ed%8c%8c%ed%8a%b8%eb%84%88%eb%a7%81%eb%8d%b0%ec%9d%b4/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/시공아이피씨-홈페이지-엠블렘_제출용.jpg",
+      "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "AI/IT/로보틱스"
       ]
     },
     {
@@ -1739,11 +1489,24 @@
       ]
     },
     {
+      "name": "2026 타임캡슐 슈퍼콘서트 in 일산",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "venue": "전시홀 9A, 전시홀 9B",
+      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26111801",
+      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469432&fileseq=3",
+      "source": "KINTEX",
+      "relevant": true,
+      "topics": [
+        "디자인/문화/예술"
+      ]
+    },
+    {
       "name": "유학네트 유학박람회",
       "start_date": "2026-12-05",
       "end_date": "2026-12-05",
       "venue": "컨퍼런스룸(남) 3F",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%9c%a0%ed%95%99%eb%84%a4%ed%8a%b8-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-8/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%9c%a0%ed%95%99%eb%84%a4%ed%8a%b8-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-8/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/유학-박람회-안내-포스터-1-1.png",
       "source": "COEX",
       "relevant": true,
@@ -1756,12 +1519,25 @@
       "start_date": "2026-12-05",
       "end_date": "2026-12-06",
       "venue": "컨퍼런스룸(남) 4F",
-      "url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ec%9b%a8%ec%9d%b4-%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2027-%ec%9c%a0%ec%9b%a8%ec%9d%b4-%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/홈페이지용-610-x-610-px.jpg",
       "source": "COEX",
       "relevant": true,
       "topics": [
         "키즈/베이비/교육"
+      ]
+    },
+    {
+      "name": "제438회 웨덱스 웨딩박람회",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "venue": "코엑스 3층 컨퍼런스룸 317호~318호",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c438%ed%9a%8c-%ec%9b%a8%eb%8d%b1%ec%8a%a4-%ec%9b%a8%eb%94%a9%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-웨딩박람회_엠블럼_1-1.jpg",
+      "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "라이프스타일/레저"
       ]
     },
     {
@@ -1791,11 +1567,24 @@
       ]
     },
     {
+      "name": "2026년 메가프로젝트 AIDC 정책․기술 컨퍼런스",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "venue": "컨퍼런스룸(남) 3F",
+      "url": "https://www.coex.co.kr/exhibitions/2026%eb%85%84-%eb%a9%94%ea%b0%80%ed%94%84%eb%a1%9c%ec%a0%9d%ed%8a%b8-aidc-%ec%a0%95%ec%b1%85%e2%80%a4%ea%b8%b0%ec%88%a0-%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-메가프로젝트_AIDC-기술-컨퍼런스_웹배너.jpg",
+      "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "디자인/문화/예술"
+      ]
+    },
+    {
       "name": "컴업 2026",
       "start_date": "2026-12-09",
       "end_date": "2026-12-11",
       "venue": "Hall C",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%bb%b4%ec%97%85-2026/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%bb%b4%ec%97%85-2026/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/07/KakaoTalk_20260714_171059124-JiHee.jpg",
       "source": "COEX",
       "relevant": false,
@@ -1808,12 +1597,38 @@
       "start_date": "2026-12-09",
       "end_date": "2026-12-11",
       "venue": "Hall B",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%ed%85%8c%ed%81%ac-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%ed%85%8c%ed%81%ac-%ed%8e%98%ec%8a%a4%ed%8b%b0%eb%b2%8c/?var_page=1&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/10/2026-코리아-테크-페스티벌_코엑스-홈페이지-엠블럼09.30_용량축소.jpg",
       "source": "COEX",
       "relevant": true,
       "topics": [
         "AI/IT/로보틱스"
+      ]
+    },
+    {
+      "name": "카페24 e:pand 2027 함께, 어제의 성장 너머로",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "venue": "그랜드볼룸",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%b9%b4%ed%8e%9824-epand-2027-%ed%95%a8%ea%bb%98-%ec%96%b4%ec%a0%9c%ec%9d%98-%ec%84%b1%ec%9e%a5-%eb%84%88%eb%a8%b8%eb%a1%9c/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/cafe24_expand2027_610x610.jpg",
+      "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "식품/F&B"
+      ]
+    },
+    {
+      "name": "2026 넥스트 크리에이티브 서울(Next Creative : SEOUL)",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-13",
+      "venue": "DDP 어울림 광장",
+      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=802&boardno=16&act=view",
+      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20261124060609603.jpg",
+      "source": "DDP",
+      "relevant": false,
+      "topics": [
+        "기타"
       ]
     },
     {
@@ -1847,7 +1662,7 @@
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
       "venue": "Hall A",
-      "url": "https://www.coex.co.kr/exhibitions/2026%ed%95%99%eb%85%84%eb%8f%84-%ec%a0%95%ec%8b%9c-%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%95%eb%b3%b4%eb%b0%95%eb%9e%8c%ed%9a%8c-2/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026%ed%95%99%eb%85%84%eb%8f%84-%ec%a0%95%ec%8b%9c-%eb%8c%80%ed%95%99%ec%9e%85%ed%95%99%ec%a0%95%eb%b3%b4%eb%b0%95%eb%9e%8c%ed%9a%8c-2/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/2027-정시-대학입학정보박람회-포스터_수정.jpg",
       "source": "COEX",
       "relevant": true,
@@ -1860,9 +1675,35 @@
       "start_date": "2026-12-11",
       "end_date": "2026-12-13",
       "venue": "Hall D",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ed%95%9c%ea%b5%ad%ea%b5%ad%ec%a0%9c%ec%b9%98%ea%b3%bc%ec%9d%98%eb%a3%8c%ea%b8%b0%ea%b8%b0-%ec%a0%84%ec%8b%9c%ed%9a%8c-%eb%b0%8f-%ed%95%99%ec%88%a0%eb%8c%80%ed%9a%8c/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ed%95%9c%ea%b5%ad%ea%b5%ad%ec%a0%9c%ec%b9%98%ea%b3%bc%ec%9d%98%eb%a3%8c%ea%b8%b0%ea%b8%b0-%ec%a0%84%ec%8b%9c%ed%9a%8c-%eb%b0%8f-%ed%95%99%ec%88%a0%eb%8c%80%ed%9a%8c/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/03/kdx-로고_V2-1-EXACTLY-25CM.png",
       "source": "COEX",
+      "relevant": false,
+      "topics": [
+        "기타"
+      ]
+    },
+    {
+      "name": "AI, 모두의 일상으로! 2026 전국민 AI 페스티벌",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-13",
+      "venue": "DDP",
+      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=801&boardno=16&act=view",
+      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20261123055323945.jpg",
+      "source": "DDP",
+      "relevant": true,
+      "topics": [
+        "AI/IT/로보틱스"
+      ]
+    },
+    {
+      "name": "코믹월드 WINTER 2026",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "venue": "전시홀 2, 전시홀 3, 전시홀 4, 전시홀 5",
+      "url": "https://www.kintex.com/web/ko/event/view.do?eventSeq=26082809",
+      "image_url": "https://www.kintex.com/imageView.do?atchmnflNo=469433&fileseq=2",
+      "source": "KINTEX",
       "relevant": false,
       "topics": [
         "기타"
@@ -1873,8 +1714,21 @@
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
       "venue": "컨퍼런스룸E",
-      "url": "https://www.coex.co.kr/exhibitions/mspac-2026-%ec%a0%9c8%ed%9a%8c-%eb%a9%94%eb%94%94%ea%b2%8c%ec%9d%b4%ed%8a%b8-%ec%84%b1%ea%b3%b5%ea%b0%9c%ec%9b%90-%ec%a0%95%eb%b3%b4%ed%95%99%ec%88%a0-%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/mspac-2026-%ec%a0%9c8%ed%9a%8c-%eb%a9%94%eb%94%94%ea%b2%8c%ec%9d%b4%ed%8a%b8-%ec%84%b1%ea%b3%b5%ea%b0%9c%ec%9b%90-%ec%a0%95%eb%b3%b4%ed%95%99%ec%88%a0-%ec%bb%a8%ed%8d%bc%eb%9f%b0%ec%8a%a4/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/코엑스용.png",
+      "source": "COEX",
+      "relevant": false,
+      "topics": [
+        "기타"
+      ]
+    },
+    {
+      "name": "2026 전국한의학학술대회 수도권역",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "venue": "오디토리움",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%a0%84%ea%b5%ad%ed%95%9c%ec%9d%98%ed%95%99%ed%95%99%ec%88%a0%eb%8c%80%ed%9a%8c-%ec%88%98%eb%8f%84%ea%b6%8c%ec%97%ad/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/6b726cae-6ead-44ca-88b4-672ab1fffe22.png",
       "source": "COEX",
       "relevant": false,
       "topics": [
@@ -1886,7 +1740,7 @@
       "start_date": "2026-12-13",
       "end_date": "2026-12-14",
       "venue": "Hall B",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%b9%b4%ec%b9%b4%ec%98%a4-%eb%b9%84%ec%a6%88%eb%8b%88%ec%8a%a4-%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%b9%b4%ec%b9%b4%ec%98%a4-%eb%b9%84%ec%a6%88%eb%8b%88%ec%8a%a4-%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/코엑스_610_610.jpg",
       "source": "COEX",
       "relevant": false,
@@ -1913,7 +1767,7 @@
       "start_date": "2026-12-17",
       "end_date": "2026-12-20",
       "venue": "Hall B",
-      "url": "https://www.coex.co.kr/exhibitions/2026-k-%ed%95%b8%eb%93%9c%eb%a9%94%ec%9d%b4%eb%93%9c%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-k-%ed%95%b8%eb%93%9c%eb%a9%94%ec%9d%b4%eb%93%9c%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2025/03/K-핸드메이드페어-2026-엠블렘국문-최슬기.jpg",
       "source": "COEX",
       "relevant": true,
@@ -1926,8 +1780,8 @@
       "start_date": "2026-12-17",
       "end_date": "2026-12-20",
       "venue": "Hall C, D",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ed%99%88%ed%85%8c%ec%9d%b4%eb%b8%94%eb%8d%b0%ec%bd%94%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/HT_포스터_2026_정사각형.png",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ed%99%88%ed%85%8c%ec%9d%b4%eb%b8%94%eb%8d%b0%ec%bd%94%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/포스터_초록_정사각형.png",
       "source": "COEX",
       "relevant": true,
       "topics": [
@@ -1939,9 +1793,22 @@
       "start_date": "2026-12-17",
       "end_date": "2026-12-20",
       "venue": "Hall A",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ea%b3%b5%ec%98%88%ed%8a%b8%eb%a0%8c%eb%93%9c%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ea%b3%b5%ec%98%88%ed%8a%b8%eb%a0%8c%eb%93%9c%ed%8e%98%ec%96%b4/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/CTF_610x610.png",
       "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "디자인/문화/예술"
+      ]
+    },
+    {
+      "name": "서울라이트 DDP 2026 겨울",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-31",
+      "venue": "DDP 기타",
+      "url": "https://ddp.or.kr/index.html?menuno=239&siteno=2&bbsno=800&boardno=16&act=view",
+      "image_url": "https://ddp.or.kr/usr/upload/board_thumb/zboardphotogallery0/20261124110052565.jpg",
+      "source": "DDP",
       "relevant": true,
       "topics": [
         "디자인/문화/예술"
@@ -1966,7 +1833,7 @@
       "start_date": "2026-12-18",
       "end_date": "2026-12-18",
       "venue": "컨퍼런스룸E",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c13%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ed%8e%b8%ec%9e%85%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=2&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c13%ed%9a%8c-%eb%8c%80%ed%95%9c%eb%af%bc%ea%b5%ad-%ed%8e%b8%ec%9e%85%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/구글_편입학박람회_1200x1200-a-1.jpg",
       "source": "COEX",
       "relevant": true,
@@ -1988,6 +1855,32 @@
       ]
     },
     {
+      "name": "IDP 수능유학박람회",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "venue": "컨퍼런스룸(남) 3F",
+      "url": "https://www.coex.co.kr/exhibitions/idp-%ec%88%98%eb%8a%a5%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-3/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/202612_수능박_코엑스전시_610x610.png",
+      "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "키즈/베이비/교육"
+      ]
+    },
+    {
+      "name": "제 23회 싱가폴 유학 박람회",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "venue": "컨퍼런스룸(남) 3F",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%a0%9c-23%ed%9a%8c-%ec%8b%b1%ea%b0%80%ed%8f%b4-%ec%9c%a0%ed%95%99-%eb%b0%95%eb%9e%8c%ed%9a%8c/?var_page=2&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/KakaoTalk_20261123_130800695.png",
+      "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "키즈/베이비/교육"
+      ]
+    },
+    {
       "name": "2026년 소상공인박람회",
       "start_date": "2026-12-22",
       "end_date": "2026-12-23",
@@ -2005,7 +1898,7 @@
       "start_date": "2026-12-22",
       "end_date": "2026-12-24",
       "venue": "Hall B",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%84%a4%eb%a7%9e%ec%9d%b4-%eb%aa%85%ec%a0%88%ec%84%a0%eb%ac%bc%ec%a0%84-4/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%84%a4%eb%a7%9e%ec%9d%b4-%eb%aa%85%ec%a0%88%ec%84%a0%eb%ac%bc%ec%a0%84-4/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/코엑스-포스터설맞이.jpg",
       "source": "COEX",
       "relevant": true,
@@ -2018,21 +1911,8 @@
       "start_date": "2026-12-23",
       "end_date": "2026-12-27",
       "venue": "Hall A",
-      "url": "https://www.coex.co.kr/exhibitions/2026%ec%84%9c%ec%9a%b8%ec%95%84%ed%8a%b8%ec%87%bc/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026%ec%84%9c%ec%9a%b8%ec%95%84%ed%8a%b8%ec%87%bc/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/01/서울아트쇼_정사각형-SEOUL-ART-SHOW.jpg",
-      "source": "COEX",
-      "relevant": true,
-      "topics": [
-        "디자인/문화/예술"
-      ]
-    },
-    {
-      "name": "서울일러스트레이션페어V.22",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-27",
-      "venue": "Hall C",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%84%9c%ec%9a%b8%ec%9d%bc%eb%9f%ac%ec%8a%a4%ed%8a%b8%eb%a0%88%ec%9d%b4%ec%84%a0%ed%8e%98%ec%96%b4v-22/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/uploads/2025/03/SIFV.22_웹배너-오씨메이커스.png",
       "source": "COEX",
       "relevant": true,
       "topics": [
@@ -2043,13 +1923,26 @@
       "name": "업라이징 페스타 Vol.2",
       "start_date": "2026-12-24",
       "end_date": "2026-12-27",
-      "venue": "The Platz",
-      "url": "https://www.coex.co.kr/exhibitions/%ec%97%85%eb%9d%bc%ec%9d%b4%ec%a7%95-%ed%8e%98%ec%8a%a4%ed%83%80-vol-2/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "venue": "THE PLATZ",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%97%85%eb%9d%bc%ec%9d%b4%ec%a7%95-%ed%8e%98%ec%8a%a4%ed%83%80-vol-2/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/05/코엑스-포스터.png",
       "source": "COEX",
       "relevant": false,
       "topics": [
         "기타"
+      ]
+    },
+    {
+      "name": "서울일러스트레이션페어V.22",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-27",
+      "venue": "Hall C",
+      "url": "https://www.coex.co.kr/exhibitions/%ec%84%9c%ec%9a%b8%ec%9d%bc%eb%9f%ac%ec%8a%a4%ed%8a%b8%eb%a0%88%ec%9d%b4%ec%85%98%ed%8e%98%ec%96%b4v-22/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2025/03/SIFV.22_웹배너-오씨메이커스.png",
+      "source": "COEX",
+      "relevant": true,
+      "topics": [
+        "디자인/문화/예술"
       ]
     },
     {
@@ -2070,7 +1963,7 @@
       "start_date": "2026-12-25",
       "end_date": "2026-12-26",
       "venue": "Hall D",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%eb%b0%95%ec%84%9c%ec%a7%84/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%eb%b0%95%ec%84%9c%ec%a7%84/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/2026-27박서진-포스터-_-컨벤션버전_최종-scaled.jpg",
       "source": "COEX",
       "relevant": true,
@@ -2083,8 +1976,8 @@
       "start_date": "2026-12-26",
       "end_date": "2026-12-26",
       "venue": "컨퍼런스 307호",
-      "url": "https://www.coex.co.kr/exhibitions/hy-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-5/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
-      "image_url": "https://www.coex.co.kr/wp-content/themes/coex-visitor/assets/images/bg/bg-hoverConvention.png",
+      "url": "https://www.coex.co.kr/exhibitions/hy-%ec%9c%a0%ed%95%99%eb%b0%95%eb%9e%8c%ed%9a%8c-5/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
+      "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/박람회-복사본.jpg",
       "source": "COEX",
       "relevant": true,
       "topics": [
@@ -2122,7 +2015,7 @@
       "start_date": "2026-12-27",
       "end_date": "2026-12-27",
       "venue": "Hall D",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%eb%b0%b1%ec%a7%80%ec%98%81/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%eb%b0%b1%ec%a7%80%ec%98%81/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/백지영백일몽_포스터최종-scaled.jpg",
       "source": "COEX",
       "relevant": true,
@@ -2135,7 +2028,7 @@
       "start_date": "2026-12-31",
       "end_date": "2027-01-01",
       "venue": "Hall D",
-      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%ec%97%a0%ec%94%a8%eb%8d%94/?var_page=3&search_start_date=2026.11.23&search_end_date=2026.12.31&list_type=LIST",
+      "url": "https://www.coex.co.kr/exhibitions/2026-%ec%bd%94%eb%a6%ac%ec%95%84-%eb%ae%a4%ec%a7%81-%ec%9c%84%eb%93%9c-%ed%81%b4%eb%9e%98%ec%8b%9d-%eb%8d%94-%ec%bc%80%ec%9d%b4%eb%a7%88%ec%8a%a4%ed%84%b0-2026-27-%ec%97%a0%ec%94%a8%eb%8d%94/?var_page=3&search_start_date=2026.11.30&search_end_date=2026.12.31&list_type=LIST",
       "image_url": "https://www.coex.co.kr/wp-content/uploads/2026/11/이수포스터.gif",
       "source": "COEX",
       "relevant": true,
